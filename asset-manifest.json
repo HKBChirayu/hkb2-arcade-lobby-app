@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/static/css/main.f9310c04.css",
+    "main.css": "/static/css/main.2b6f2653.css",
     "main.js": "/static/js/main.1ea6fb1c.js",
     "static/js/27.9e9e50dc.chunk.js": "/static/js/27.9e9e50dc.chunk.js",
     "static/media/mobile-landscape.jpg": "/static/media/mobile-landscape.9c5905f12ff8a38ddd1d.jpg",
@@ -30,7 +30,7 @@
     "static/media/down_arrow.svg": "/static/media/down_arrow.78417ec3d7ebd67f84799c008f361bd9.svg"
   },
   "entrypoints": [
-    "static/css/main.f9310c04.css",
+    "static/css/main.2b6f2653.css",
     "static/js/main.1ea6fb1c.js"
   ]
 }
